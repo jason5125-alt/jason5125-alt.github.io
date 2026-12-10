@@ -1,54 +1,79 @@
 <!DOCTYPE html>
-<html lang="ko">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="허준석 (JunSeok Her) — 가톨릭대학교 바이오메디컬소프트웨어학과. 약물감시(Pharmacovigilance), FAERS, 헬스케어 데이터 엔지니어링.">
-<title>허준석 | JunSeok Her</title>
+<meta name="description" content="JunSeok Her — Undergraduate researcher at The Catholic University of Korea, Department of Biomedical Software Engineering. Pharmacovigilance, FAERS, and healthcare data engineering.">
+<title>JunSeok Her</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="index.css">
+<style>
+  /* Readability overrides (loaded after index.css so they take priority) */
+  body {
+    font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+    font-size: 17px;
+    line-height: 1.7;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+  }
+  .intro-text, .entry-desc, .project-desc, .pub-authors, .meta-line, .role-line {
+    font-size: 1rem;
+    line-height: 1.75;
+  }
+  .entry-title, .pub-title, .project-title, .skills-subtitle { font-weight: 600; }
+  .pub-title { line-height: 1.5; }
+  .entry-org, .pub-status, .entry-period, .project-period { font-weight: 500; }
+  .sidebar-nav a { font-size: 0.95rem; font-weight: 500; letter-spacing: 0.01em; }
+  .tag-list li, .interest-tags li { font-size: 0.85rem; font-weight: 500; }
+  .pub-note { font-size: 0.85rem; opacity: 0.75; margin-top: 0.5rem; }
+</style>
 </head>
 <body>
   <aside class="sidebar">
     <div class="sidebar-inner">
-      <img class="profile-photo" src="Profile.jpg" alt="프로필 사진">
-      <p class="sidebar-name">허준석</p>
-      <p class="sidebar-name-en">JunSeok Her</p>
+      <img class="profile-photo" src="Profile.jpg" alt="Profile photo of JunSeok Her">
+      <p class="sidebar-name">JunSeok Her</p>
       <p class="sidebar-role">Biomedical Software &amp; Data Science<br>Pharmacovigilance · Healthcare Data</p>
       <nav class="sidebar-nav">
-        <a href="#about" data-nav="about"><span class="nav-line"></span>소개</a>
-        <a href="#experience" data-nav="experience"><span class="nav-line"></span>경력</a>
-        <a href="#publications" data-nav="publications"><span class="nav-line"></span>논문 · 발표</a>
-        <a href="#projects" data-nav="projects"><span class="nav-line"></span>프로젝트</a>
-        <a href="#education" data-nav="education"><span class="nav-line"></span>학력</a>
-        <a href="#skills" data-nav="skills"><span class="nav-line"></span>기술</a>
-        <a href="#awards" data-nav="awards"><span class="nav-line"></span>수상 및 자격</a>
+        <a href="#about" data-nav="about"><span class="nav-line"></span>About</a>
+        <a href="#experience" data-nav="experience"><span class="nav-line"></span>Experience</a>
+        <a href="#publications" data-nav="publications"><span class="nav-line"></span>Publications</a>
+        <a href="#projects" data-nav="projects"><span class="nav-line"></span>Projects</a>
+        <a href="#education" data-nav="education"><span class="nav-line"></span>Education</a>
+        <a href="#skills" data-nav="skills"><span class="nav-line"></span>Skills</a>
+        <a href="#awards" data-nav="awards"><span class="nav-line"></span>Awards &amp; Memberships</a>
       </nav>
       <p class="sidebar-foot">© 2026 JunSeok Her</p>
     </div>
   </aside>
 
   <main class="content">
-    <!-- 소개 -->
+    <!-- About -->
     <section id="about" class="section">
-      <p class="eyebrow">안녕하세요, 저는</p>
-      <h1 class="name-huge">허준석</h1>
-      <p class="role-line">가톨릭대학교 바이오메디컬소프트웨어학과 · 의생명데이터사이언스 복수전공</p>
-      <p class="meta-line">대한민국 · jason5125@catholic.ac.kr · +82 10-9675-7820</p>
+      <p class="eyebrow">Hello, I'm</p>
+      <h1 class="name-huge">JunSeok Her</h1>
+      <p class="role-line">Department of Biomedical Software Engineering · Double Major in Biomedical Data Science, The Catholic University of Korea</p>
+      <p class="meta-line">Republic of Korea · jason5125@catholic.ac.kr · +82 10-9675-7820</p>
       <p class="intro-text">
-        약물감시(Pharmacovigilance)와 헬스케어 데이터 엔지니어링을 연구하는 학부생입니다.
-        FAERS(FDA Adverse Event Reporting System) 데이터를 대규모로 통합하고, 중복 보고를
-        걸러내는 여러 전략을 설계·비교하여 <strong>중복제거 방식이 불균형 분석(disproportionality)
-        추정치에 미치는 영향</strong>을 연구했습니다. 최근에는 오픈소스 LLM과 지도학습 모델의
-        이상사례 중대성 분류 성능을 비교하고 있으며, 연세대학교 디지털헬스연구원에서
-        Sentinel CDM 구축에 참여하고 있습니다.
+        I am an undergraduate researcher working on pharmacovigilance and healthcare data engineering.
+        I have integrated large-scale data from the FDA Adverse Event Reporting System (FAERS) and designed
+        and compared deduplication strategies to study <strong>how the choice of deduplication method affects
+        disproportionality estimates</strong>. More recently, I compared open-source large language models
+        with supervised classifiers for adverse event seriousness classification, evaluating generalization
+        by training-set item coverage. I am also a research intern at the Yonsei Institute for Digital Health,
+        where I contribute to building a Sentinel Common Data Model.
       </p>
 
-      <ul class="interest-tags" aria-label="관심 분야">
+      <ul class="interest-tags" aria-label="Research interests">
         <li>Biomedical Data Science</li>
         <li>Pharmacovigilance</li>
+        <li>Healthcare Data Engineering</li>
         <li>Deduplication</li>
-        <li>Hospital Information System</li>
-        <li>LLM for Healthcare</li>
+        <li>Hospital Information Systems</li>
+        <li>LLMs for Healthcare</li>
       </ul>
 
       <div class="social-links">
@@ -57,13 +82,13 @@
             <path d="M12 0C5.37 0 0 5.5 0 12.3c0 5.44 3.44 10.05 8.21 11.68.6.11.82-.27.82-.6 0-.29-.01-1.06-.02-2.08-3.34.75-4.04-1.66-4.04-1.66-.55-1.43-1.34-1.82-1.34-1.82-1.09-.77.08-.75.08-.75 1.21.09 1.84 1.28 1.84 1.28 1.07 1.87 2.81 1.33 3.5 1.02.11-.79.42-1.33.76-1.64-2.67-.31-5.47-1.38-5.47-6.14 0-1.36.47-2.46 1.24-3.33-.12-.31-.54-1.57.12-3.28 0 0 1.01-.33 3.3 1.27a11.2 11.2 0 0 1 6 0c2.29-1.6 3.3-1.27 3.3-1.27.66 1.71.24 2.97.12 3.28.77.87 1.24 1.97 1.24 3.33 0 4.77-2.81 5.82-5.49 6.13.43.38.81 1.13.81 2.28 0 1.65-.02 2.98-.02 3.38 0 .33.22.72.83.6C20.57 22.34 24 17.74 24 12.3 24 5.5 18.63 0 12 0Z"/>
           </svg>
         </a>
-        <!-- LinkedIn 주소가 생기면 href="#" 를 바꿔주세요 -->
+        <!-- Replace href="#" with your LinkedIn URL when available -->
         <a href="#" class="icon-link" aria-label="LinkedIn">
           <svg viewBox="0 0 24 24" width="22" height="22" fill="currentColor" aria-hidden="true">
             <path d="M20.45 20.45h-3.55v-5.57c0-1.33-.02-3.04-1.85-3.04-1.86 0-2.15 1.45-2.15 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.56V9h3.56v11.45ZM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0Z"/>
           </svg>
         </a>
-        <a href="mailto:jason5125@catholic.ac.kr" class="icon-link" aria-label="이메일">
+        <a href="mailto:jason5125@catholic.ac.kr" class="icon-link" aria-label="Email">
           <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <rect x="3" y="5" width="18" height="14" rx="2"/>
             <path d="M3 7l9 6 9-6"/>
@@ -74,60 +99,60 @@
 
     <hr class="divider">
 
-    <!-- 경력 -->
+    <!-- Experience -->
     <section id="experience" class="section">
-      <h2 class="section-title"><span class="section-number">01.</span>경력</h2>
+      <h2 class="section-title"><span class="section-number">01.</span>Experience</h2>
 
       <div class="entry">
-        <div class="entry-period">2026.10 – 현재</div>
+        <div class="entry-period">Oct 2026 – Present</div>
         <div class="entry-main">
-          <p class="entry-title">Research Intern <span class="badge badge-live">진행중</span></p>
-          <p class="entry-org">연세대학교 디지털헬스연구소 (Yonsei Institute for Digital Health)</p>
-          <p class="entry-desc">Sentinel CDM(Common Data Model) 구축 업무에 참여하고 있습니다.</p>
+          <p class="entry-title">Research Intern <span class="badge badge-live">Ongoing</span></p>
+          <p class="entry-org">Yonsei Institute for Digital Health, Yonsei University</p>
+          <p class="entry-desc">Contributing to the construction of a Sentinel Common Data Model (CDM).</p>
         </div>
       </div>
 
       <div class="entry">
-        <div class="entry-period">2025.05 – 현재</div>
+        <div class="entry-period">May 2025 – Present</div>
         <div class="entry-main">
-          <p class="entry-title">학부연구생 <span class="badge badge-live">진행중</span></p>
-          <p class="entry-org">PHI LAB · 가톨릭대학교 (지도교수: 김효정)</p>
+          <p class="entry-title">Undergraduate Researcher <span class="badge badge-live">Ongoing</span></p>
+          <p class="entry-org">PHI LAB, The Catholic University of Korea (Advisor: Prof. Hyo Jung Kim)</p>
           <p class="entry-desc">
-            FAERS 데이터 전처리·대규모 통합 및 마이그레이션, 중복제거 전략 설계·평가,
-            Python·PostgreSQL 기반 데이터 파이프라인 구축. 오픈소스 LLM과 지도학습 분류기의
-            이상사례 중대성 분류 성능 비교 연구를 수행했습니다.
+            FAERS data preprocessing, large-scale integration, and migration; design and evaluation of
+            deduplication strategies; data pipelines built with Python and PostgreSQL. Compared open-source
+            LLMs with supervised classifiers for adverse event seriousness classification.
           </p>
           <ul class="tag-list"><li>FAERS</li><li>PostgreSQL</li><li>Python</li><li>LLM</li></ul>
         </div>
       </div>
 
       <div class="entry">
-        <div class="entry-period">2026.03</div>
+        <div class="entry-period">Mar 2026</div>
         <div class="entry-main">
           <p class="entry-title">Student Project Manager</p>
           <p class="entry-org">2026 Global Healthcare Mobility Week</p>
           <p class="entry-desc">
-            글로벌 헬스케어 교류 프로그램의 학생 프로젝트 매니저로 참여해 세부 일정과
-            발표 세션 운영을 총괄했습니다.
+            Served as student project manager for a global healthcare exchange program, overseeing the
+            detailed schedule and the presentation sessions.
           </p>
         </div>
       </div>
 
       <div class="entry">
-        <div class="entry-period">2025.12</div>
+        <div class="entry-period">Dec 2025</div>
         <div class="entry-main">
           <p class="entry-title">Assistant Instructor</p>
-          <p class="entry-org">2025 동계 집중학습 취업역량 강화 PBL 프로그램</p>
-          <p class="entry-desc">PBL 프로그램 조교로 참여해 데이터 분석 실습 및 프로젝트 진행을 보조했습니다.</p>
+          <p class="entry-org">2025 Winter Intensive PBL Program for Career Competency</p>
+          <p class="entry-desc">Assisted with hands-on data analysis sessions and student projects as a teaching assistant.</p>
         </div>
       </div>
     </section>
 
     <hr class="divider">
 
-    <!-- 논문 · 발표 -->
+    <!-- Publications -->
     <section id="publications" class="section">
-      <h2 class="section-title"><span class="section-number">02.</span>논문 · 발표</h2>
+      <h2 class="section-title"><span class="section-number">02.</span>Publications &amp; Presentations</h2>
 
       <article class="pub">
         <div class="pub-head">
@@ -138,56 +163,83 @@
           Sensitivity of Disproportionality Estimates to Deduplication Strategies in the FDA
           Adverse Event Reporting System: A Comparative Methods Study
         </p>
-        <p class="pub-authors"><strong>J. S. Her</strong>, J. H. Han, J.-H. Yoon, W. Park, H. J. Kim</p>
+        <p class="pub-authors"><strong>J. S. Her</strong>, J. H. Han, J.-H. Yoon, W. Park, H. J. Kim*</p>
       </article>
 
       <article class="pub">
         <div class="pub-head">
-          <span class="badge">e-Poster</span>
-          <span class="pub-status">KOSMI 2026 Fall Conference · 경주 · 2026.11</span>
+          <span class="badge">Conference</span>
+          <span class="pub-status">ACM SAC 2027 · Gwangju, Korea · Accepted (Full paper)</span>
         </div>
         <p class="pub-title">
-          FAERS 약물이상사례 보고의 중대성 분류에서 학습자료 내 항목 중첩 여부에 따른
-          대규모 언어모델과 지도학습 모델의 일반화 성능 비교
+          Training-Set Item Coverage and Adverse Event Seriousness Classification: Comparing LLMs with
+          TF-IDF-Based Supervised Models
         </p>
-        <p class="pub-authors"><strong>J. S. Her</strong>, J. Y. Park, J. W. Yoo, H. J. Kim</p>
+        <p class="pub-authors"><strong>J. S. Her</strong>, J. W. Yoo, J. Y. Park, H. J. Kim* —
+          <em>Proceedings of the 42nd ACM/SIGAPP Symposium on Applied Computing (SAC '27)</em></p>
+      </article>
+
+      <article class="pub">
+        <div class="pub-head">
+          <span class="badge">Journal</span>
+          <span class="pub-status">Healthcare · 2026</span>
+        </div>
+        <p class="pub-title">
+          Concurrent Associations of Gaming Time and Problematic Gaming with Depressive Symptoms in Children
+          and Adolescents: A Three-Wave Cohort Study with Complementary Machine Learning Classification
+        </p>
+        <p class="pub-authors">Y. S. Lee, <strong>J. S. Her</strong>, H. J. Kim*</p>
       </article>
 
       <article class="pub">
         <div class="pub-head">
           <span class="badge">e-Poster</span>
-          <span class="pub-status">KOSMI 2025 Fall Conference · 인천 · 2025.11</span>
+          <span class="pub-status">KOSMI 2026 Fall Conference · Gyeongju, Korea · Nov 2026</span>
+        </div>
+        <p class="pub-title">
+          Generalization of Large Language Models and Supervised Models by Training-Set Item Overlap in
+          Seriousness Classification of FAERS Adverse Event Reports (in Korean)
+        </p>
+        <p class="pub-authors"><strong>J. S. Her</strong>, J. Y. Park, J. W. Yoo, H. J. Kim*</p>
+      </article>
+
+      <article class="pub">
+        <div class="pub-head">
+          <span class="badge">e-Poster</span>
+          <span class="pub-status">KOSMI 2025 Fall Conference · Incheon, Korea · Nov 2025</span>
         </div>
         <p class="pub-title">Systematic Evaluation of Deduplication Strategies in FAERS for Drug-AE Signal Detection</p>
-        <p class="pub-authors"><strong>J. S. Her</strong>, H. J. Kim</p>
+        <p class="pub-authors"><strong>J. S. Her</strong>, Y. S. Lee, H. J. Kim*</p>
       </article>
+
+      <p class="pub-note">* Corresponding author</p>
     </section>
 
     <hr class="divider">
 
-    <!-- 프로젝트 -->
+    <!-- Projects -->
     <section id="projects" class="section">
-      <h2 class="section-title"><span class="section-number">03.</span>프로젝트</h2>
+      <h2 class="section-title"><span class="section-number">03.</span>Projects</h2>
 
       <div class="project-grid">
         <div class="project-card">
-          <p class="project-period">2025.05 – 현재</p>
+          <p class="project-period">May 2025 – Present</p>
           <p class="project-title">FAERS Deduplication Methodology</p>
-          <p class="project-desc">FAERS 데이터 마이그레이션, 중복제거 알고리즘 설계, 불균형 분석 추정치의 민감도 평가</p>
+          <p class="project-desc">FAERS data migration, deduplication algorithm design, and sensitivity of disproportionality estimates.</p>
           <ul class="tag-list"><li>SQL</li><li>Python</li><li>Signal Detection</li></ul>
         </div>
 
         <div class="project-card">
-          <p class="project-period">2026.07 – 2026.11</p>
+          <p class="project-period">Jul 2026 – Nov 2026</p>
           <p class="project-title">LLM vs. Supervised Models for AE Seriousness Classification</p>
-          <p class="project-desc">FAERS에서 오픈소스 LLM과 지도학습 분류기를 비교하고, 학습자료 내 항목 중첩 여부에 따른 일반화 성능을 평가</p>
+          <p class="project-desc">Compared open-source LLMs with supervised classifiers on FAERS and evaluated generalization by training-set item coverage.</p>
           <ul class="tag-list"><li>LLM</li><li>Classification</li><li>Generalization</li></ul>
         </div>
 
         <div class="project-card">
-          <p class="project-period">2025.09 – 2025.11</p>
-          <p class="project-title">학술연구장학 프로젝트</p>
-          <p class="project-desc">데이터 분석 및 인공지능 구현</p>
+          <p class="project-period">Sep 2025 – Nov 2025</p>
+          <p class="project-title">Academic Research Scholarship Project</p>
+          <p class="project-desc">Data analysis and artificial intelligence implementation.</p>
           <ul class="tag-list"><li>Data Analysis</li><li>AI</li></ul>
         </div>
       </div>
@@ -195,16 +247,16 @@
 
     <hr class="divider">
 
-    <!-- 학력 -->
+    <!-- Education -->
     <section id="education" class="section">
-      <h2 class="section-title"><span class="section-number">04.</span>학력</h2>
+      <h2 class="section-title"><span class="section-number">04.</span>Education</h2>
 
       <div class="entry">
-        <div class="entry-period">2024.03 – 현재</div>
+        <div class="entry-period">Mar 2024 – Present</div>
         <div class="entry-main">
-          <p class="entry-title">바이오메디컬소프트웨어학과 · 의생명데이터사이언스 복수전공</p>
-          <p class="entry-org">가톨릭대학교 (지도교수: 김효정)</p>
-          <p class="entry-desc">주요 수강 과목</p>
+          <p class="entry-title">B.S. in Biomedical Software Engineering · Double Major in Biomedical Data Science</p>
+          <p class="entry-org">The Catholic University of Korea (Advisor: Prof. Hyo Jung Kim)</p>
+          <p class="entry-desc">Selected coursework</p>
           <ul class="tag-list course-list">
             <li>Computer and Programming I</li>
             <li>Artificial Intelligence Programming Design</li>
@@ -220,19 +272,19 @@
       </div>
 
       <div class="entry">
-        <div class="entry-period">2021.03 – 2024.02</div>
+        <div class="entry-period">Mar 2021 – Feb 2024</div>
         <div class="entry-main">
-          <p class="entry-title">선덕고등학교</p>
-          <p class="entry-org">졸업</p>
+          <p class="entry-title">Sunduck High School</p>
+          <p class="entry-org">Graduated</p>
         </div>
       </div>
     </section>
 
     <hr class="divider">
 
-    <!-- 기술 -->
+    <!-- Skills -->
     <section id="skills" class="section">
-      <h2 class="section-title"><span class="section-number">05.</span>기술</h2>
+      <h2 class="section-title"><span class="section-number">05.</span>Skills</h2>
 
       <div class="skills-grid">
         <div class="skills-group">
@@ -245,20 +297,21 @@
         </div>
         <div class="skills-group">
           <h3 class="skills-subtitle">Methods</h3>
-          <ul class="tag-list"><li>Data Cleaning &amp; Deduplication</li><li>Statistical Analysis</li><li>Data Pipeline</li><li>Disproportionality Analysis</li></ul>
+          <ul class="tag-list"><li>Data Cleaning &amp; Deduplication</li><li>Statistical Analysis</li><li>Data Pipelines</li><li>Disproportionality Analysis</li></ul>
         </div>
       </div>
     </section>
 
     <hr class="divider">
 
-    <!-- 수상 및 자격 -->
+    <!-- Awards & Memberships -->
     <section id="awards" class="section">
-      <h2 class="section-title"><span class="section-number">06.</span>수상 및 자격</h2>
+      <h2 class="section-title"><span class="section-number">06.</span>Awards, Certifications &amp; Memberships</h2>
       <ul class="award-list">
-        <li><span class="award-year">2026</span><span>학술연구장학 <strong>최우수상</strong> (Academic Research Scholarship: Grand Award)</span></li>
-        <li><span class="award-year">2025</span><span>학술연구장학 장려상 (Academic Research Scholarship: Encouragement Award)</span></li>
-        <li><span class="award-year">자격</span><span>ADsP (데이터분석 준전문가)</span></li>
+        <li><span class="award-year">2026</span><span>Academic Research Scholarship, <strong>Grand Award</strong></span></li>
+        <li><span class="award-year">2025</span><span>Academic Research Scholarship, Encouragement Award</span></li>
+        <li><span class="award-year">Cert.</span><span>ADsP (Advanced Data Analytics Semi-Professional)</span></li>
+        <li><span class="award-year">2026</span><span>ACM (Association for Computing Machinery), Student Member</span></li>
       </ul>
     </section>
   </main>
@@ -284,7 +337,7 @@
 
       sections.forEach(function (s) { observer.observe(s); });
 
-      // 스크롤 시 섹션 페이드인
+      // Fade sections in on scroll
       var reveal = new IntersectionObserver(function (entries) {
         entries.forEach(function (e) {
           if (e.isIntersecting) { e.target.classList.add('visible'); reveal.unobserve(e.target); }
